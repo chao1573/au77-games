@@ -8,6 +8,15 @@
 - `games/xiangqin.html`：《相亲练习手册》游戏资料与商店入口。
 - `privacy/xiangqin.html`：《相亲练习手册》独立隐私政策。
 - `privacy/mafialove.html`：Mafia Love 独立隐私政策（简体中文 / English）。
+- `support/offsidehearts.html`：Offside Hearts 技术支持（English / 简体中文 / Français canadien）。
+- `privacy/offsidehearts.html`：Offside Hearts 独立隐私政策（同上）。
+
+## Offside Hearts · App Store 网址
+
+- 技术支持：`https://chao1573.github.io/au77-games/support/offsidehearts.html`
+- 隐私政策：`https://chao1573.github.io/au77-games/privacy/offsidehearts.html`
+
+两页各有英文、简体中文、加拿大法语段落及页面内语言导航。提交商店前需确认线上页面可直接访问，并核对最终 iOS 包的数据处理、发行主体和 App Store Connect 隐私问卷。
 - `PUBLISH_CHECKLIST.md`：提交 TapTap 前的核对事项。
 
 ## 本次已经确认的《相亲练习手册》方案
