@@ -10,6 +10,23 @@
 - `privacy/mafialove.html`：Mafia Love 独立隐私政策（简体中文 / English）。
 - `support/offsidehearts.html`：Offside Hearts 技术支持（English / 简体中文 / Français canadien）。
 - `privacy/offsidehearts.html`：Offside Hearts 独立隐私政策（同上）。
+- `support/pixelmafia.html`：Pixel Mafia 支持与帮助（简体中文 / English）。
+- `privacy/pixelmafia.html`：Pixel Mafia 隐私政策草稿（简体中文 / English），待发行核对后生效。
+- `styles/pixelmafia.css`：Pixel Mafia 两页共用样式。
+- `games/pixelmafia.html`：Pixel Mafia 中英双语营销页，包含玩法介绍、宣传截图、发行说明和支持入口。
+- `styles/pixelmafia-marketing.css`：营销页独立响应式样式。
+- `assets/pixelmafia/`：来自游戏项目既有商店资料的三张宣传截图。
+- `app-ads.txt`：网站根目录的广告卖方授权文件，包含 Google 与 ironSource 的指定条目。
+
+## Pixel Mafia · 页面网址
+
+- 营销页：`https://chao1573.github.io/au77-games/games/pixelmafia.html`
+- 支持：`https://chao1573.github.io/au77-games/support/pixelmafia.html`
+- 隐私政策草稿：`https://chao1573.github.io/au77-games/privacy/pixelmafia.html`
+
+当前确认：提供广告及内购；无玩家账号、云存档或额外统计/崩溃 SDK；客服邮箱为 `chao1573@qq.com`。存档说明参考相邻 `PixelMafia` 项目的上架模板及存档实现，网页未修改该游戏项目。
+
+隐私页暂为未生效草稿。发布为正式政策前须确认实际运营主体及生效日期、最终使用 Unity LevelPlay 还是 Unity Ads、聚合时实际启用的各广告网络及其隐私链接、最终 SDK 的数据与授权行为，以及内购支付平台、商品类型和恢复方式。当前本地游戏代码的广告与购买仍为演示实现，不能据此认定正式发行包行为。页面不承诺“未收集数据”。部署后还需验证以上 HTTPS 地址可访问，再填入商店。
 
 ## Offside Hearts · App Store 网址
 
